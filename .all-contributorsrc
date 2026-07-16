@@ -256,6 +256,20 @@
             "avatar_url": "https://avatars.githubusercontent.com/u/56204853?v=4",
             "profile": "https://rso.pt",
             "contributions": ["code"]
+        },
+        {
+            "login": "matejdro",
+            "name": "Matej Drobnič",
+            "avatar_url": "https://avatars.githubusercontent.com/u/507922?v=4",
+            "profile": "https://github.com/matejdro",
+            "contributions": ["code"]
+        },
+        {
+            "login": "LeagueOfPoro",
+            "name": "League of Poro",
+            "avatar_url": "https://avatars.githubusercontent.com/u/95635582?v=4",
+            "profile": "https://www.youtube.com/@LeagueOfPoro",
+            "contributions": ["code"]
         }
     ],
     "contributorsPerLine": 7,
